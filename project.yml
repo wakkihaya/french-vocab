@@ -24,6 +24,7 @@ targets:
       - path: Resources/vocabulary.json
       - path: Resources/PageImages
         type: folder
+      - path: FrenchVocab/Assets.xcassets
     info:
       path: FrenchVocab/Info.plist
       properties:

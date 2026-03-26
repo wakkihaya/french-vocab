@@ -1,0 +1,1524 @@
+{
+  "categories": [
+    {
+      "id": "nombres",
+      "nameFR": "Nombres & Rang",
+      "nameEN": "Numbers & Ordinals",
+      "icon": "123.rectangle",
+      "items": [
+        {
+          "id": "nombres_0001",
+          "french": "Premier (masculin) / première (féminin)",
+          "english": "first",
+          "imageName": null
+        },
+        {
+          "id": "nombres_0002",
+          "french": "Deuxième",
+          "english": "second",
+          "imageName": null
+        },
+        {
+          "id": "nombres_0003",
+          "french": "Troisième",
+          "english": "third",
+          "imageName": null
+        },
+        {
+          "id": "nombres_0004",
+          "french": "Quatrième",
+          "english": "fourth",
+          "imageName": null
+        },
+        {
+          "id": "nombres_0005",
+          "french": "Cinquième",
+          "english": "fifth",
+          "imageName": null
+        },
+        {
+          "id": "nombres_0006",
+          "french": "Sixième",
+          "english": "sixth",
+          "imageName": null
+        }
+      ]
+    },
+    {
+      "id": "argent",
+      "nameFR": "Argent",
+      "nameEN": "Money",
+      "icon": "eurosign.circle",
+      "items": [
+        {
+          "id": "argent_0001",
+          "french": "Centime",
+          "english": "cent",
+          "imageName": null
+        },
+        {
+          "id": "argent_0002",
+          "french": "Swiss franc",
+          "english": "franc suisse",
+          "imageName": null
+        },
+        {
+          "id": "argent_0003",
+          "french": "Dollar",
+          "english": "dollars",
+          "imageName": null
+        },
+        {
+          "id": "argent_0004",
+          "french": "Euro",
+          "english": "euro",
+          "imageName": null
+        },
+        {
+          "id": "argent_0005",
+          "french": "Couronne anglaise",
+          "english": "pound",
+          "imageName": null
+        }
+      ]
+    },
+    {
+      "id": "famille",
+      "nameFR": "La Famille",
+      "nameEN": "Family",
+      "icon": "figure.2.and.child.holdinghands",
+      "items": [
+        {
+          "id": "famille_0001",
+          "french": "",
+          "english": "",
+          "imageName": "page_005.jpg"
+        },
+        {
+          "id": "famille_0002",
+          "french": "Arbre généalogique",
+          "english": "family tree",
+          "imageName": null
+        },
+        {
+          "id": "famille_0003",
+          "french": "Neveu",
+          "english": "nefew",
+          "imageName": null
+        },
+        {
+          "id": "famille_0004",
+          "french": "Nièce",
+          "english": "niece",
+          "imageName": null
+        },
+        {
+          "id": "famille_0005",
+          "french": "Nouveau née",
+          "english": "new born",
+          "imageName": null
+        },
+        {
+          "id": "famille_0006",
+          "french": "Nourrisson",
+          "english": "infant",
+          "imageName": null
+        },
+        {
+          "id": "famille_0007",
+          "french": "Le fils",
+          "english": "the son",
+          "imageName": null
+        },
+        {
+          "id": "famille_0008",
+          "french": "La fille",
+          "english": "the daughter",
+          "imageName": null
+        },
+        {
+          "id": "famille_0009",
+          "french": "Les petits-enfants",
+          "english": "the grandchildren",
+          "imageName": null
+        },
+        {
+          "id": "famille_0010",
+          "french": "Le petit-fils",
+          "english": "the grandson",
+          "imageName": null
+        },
+        {
+          "id": "famille_0011",
+          "french": "La petite-fille",
+          "english": "the granddaughter",
+          "imageName": null
+        },
+        {
+          "id": "famille_0012",
+          "french": "Le mari",
+          "english": "the husband",
+          "imageName": null
+        },
+        {
+          "id": "famille_0013",
+          "french": "La femme / l’épouse",
+          "english": "the wife",
+          "imageName": null
+        },
+        {
+          "id": "famille_0014",
+          "french": "Le beau-père",
+          "english": "the stepfather / father-in-law",
+          "imageName": null
+        },
+        {
+          "id": "famille_0015",
+          "french": "La belle-mère",
+          "english": "the stepmother / mother-in-law",
+          "imageName": null
+        },
+        {
+          "id": "famille_0016",
+          "french": "Le beau-frère",
+          "english": "the brother-in-law",
+          "imageName": null
+        },
+        {
+          "id": "famille_0017",
+          "french": "La belle-sœur",
+          "english": "the sister-in-law",
+          "imageName": null
+        },
+        {
+          "id": "famille_0018",
+          "french": "L’adolescent / l’adolescente",
+          "english": "the teenager",
+          "imageName": null
+        },
+        {
+          "id": "famille_0019",
+          "french": "Le couple",
+          "english": "the couple",
+          "imageName": null
+        },
+        {
+          "id": "famille_0020",
+          "french": "Le fiancé",
+          "english": "the fiancé",
+          "imageName": null
+        },
+        {
+          "id": "famille_0021",
+          "french": "La fiancée",
+          "english": "the fiancée",
+          "imageName": null
+        },
+        {
+          "id": "famille_0022",
+          "french": "Le mariage",
+          "english": "the marriage / the wedding",
+          "imageName": null
+        },
+        {
+          "id": "famille_0023",
+          "french": "La belle-famille",
+          "english": "the in-laws",
+          "imageName": null
+        },
+        {
+          "id": "famille_0024",
+          "french": "Le beau-fils",
+          "english": "the stepson / son-in-law",
+          "imageName": null
+        },
+        {
+          "id": "famille_0025",
+          "french": "La belle-fille",
+          "english": "the stepdaughter / daughter-in-law",
+          "imageName": null
+        },
+        {
+          "id": "famille_0026",
+          "french": "Le demi-frère",
+          "english": "the half-brother",
+          "imageName": null
+        },
+        {
+          "id": "famille_0027",
+          "french": "La demi-sœur",
+          "english": "the half-sister",
+          "imageName": null
+        },
+        {
+          "id": "famille_0028",
+          "french": "La famille proche",
+          "english": "the close family",
+          "imageName": null
+        },
+        {
+          "id": "famille_0029",
+          "french": "La famille éloignée",
+          "english": "the extended family",
+          "imageName": null
+        },
+        {
+          "id": "famille_0030",
+          "french": "Les ancêtres",
+          "english": "the ancestors",
+          "imageName": null
+        },
+        {
+          "id": "famille_0031",
+          "french": "Les descendants",
+          "english": "the descendants",
+          "imageName": null
+        },
+        {
+          "id": "famille_0032",
+          "french": "Les jumeaux",
+          "english": "twins",
+          "imageName": null
+        },
+        {
+          "id": "famille_0033",
+          "french": "Le jumeau",
+          "english": "the twin (male)",
+          "imageName": null
+        },
+        {
+          "id": "famille_0034",
+          "french": "La jumelle",
+          "english": "the twin (female)",
+          "imageName": null
+        }
+      ]
+    },
+    {
+      "id": "vetements",
+      "nameFR": "Les Vêtements",
+      "nameEN": "Clothing",
+      "icon": "tshirt",
+      "items": [
+        {
+          "id": "vetements_0001",
+          "french": "",
+          "english": "",
+          "imageName": "page_007.jpg"
+        },
+        {
+          "id": "vetements_0002",
+          "french": "",
+          "english": "",
+          "imageName": "page_008.jpg"
+        },
+        {
+          "id": "vetements_0003",
+          "french": "",
+          "english": "",
+          "imageName": "page_009.jpg"
+        },
+        {
+          "id": "vetements_0004",
+          "french": "",
+          "english": "",
+          "imageName": "page_010.jpg"
+        },
+        {
+          "id": "vetements_0005",
+          "french": "",
+          "english": "",
+          "imageName": "page_011.jpg"
+        },
+        {
+          "id": "vetements_0006",
+          "french": "",
+          "english": "",
+          "imageName": "page_012.jpg"
+        },
+        {
+          "id": "vetements_0007",
+          "french": "",
+          "english": "",
+          "imageName": "page_013.jpg"
+        },
+        {
+          "id": "vetements_0008",
+          "french": "",
+          "english": "",
+          "imageName": "page_014.jpg"
+        },
+        {
+          "id": "vetements_0009",
+          "french": "",
+          "english": "",
+          "imageName": "page_015.jpg"
+        },
+        {
+          "id": "vetements_0010",
+          "french": "",
+          "english": "",
+          "imageName": "page_016.jpg"
+        },
+        {
+          "id": "vetements_0011",
+          "french": "",
+          "english": "",
+          "imageName": "page_017.jpg"
+        },
+        {
+          "id": "vetements_0012",
+          "french": "",
+          "english": "",
+          "imageName": "page_018.jpg"
+        },
+        {
+          "id": "vetements_0013",
+          "french": "",
+          "english": "",
+          "imageName": "page_019.jpg"
+        },
+        {
+          "id": "vetements_0014",
+          "french": "",
+          "english": "",
+          "imageName": "page_020.jpg"
+        },
+        {
+          "id": "vetements_0015",
+          "french": "",
+          "english": "",
+          "imageName": "page_021.jpg"
+        },
+        {
+          "id": "vetements_0016",
+          "french": "",
+          "english": "",
+          "imageName": "page_022.jpg"
+        },
+        {
+          "id": "vetements_0017",
+          "french": "",
+          "english": "",
+          "imageName": "page_023.jpg"
+        },
+        {
+          "id": "vetements_0018",
+          "french": "",
+          "english": "",
+          "imageName": "page_024.jpg"
+        },
+        {
+          "id": "vetements_0019",
+          "french": "",
+          "english": "",
+          "imageName": "page_025.jpg"
+        },
+        {
+          "id": "vetements_0020",
+          "french": "",
+          "english": "",
+          "imageName": "page_026.jpg"
+        },
+        {
+          "id": "vetements_0021",
+          "french": "",
+          "english": "",
+          "imageName": "page_027.jpg"
+        },
+        {
+          "id": "vetements_0022",
+          "french": "",
+          "english": "",
+          "imageName": "page_028.jpg"
+        },
+        {
+          "id": "vetements_0023",
+          "french": "",
+          "english": "",
+          "imageName": "page_029.jpg"
+        },
+        {
+          "id": "vetements_0024",
+          "french": "Déguisement",
+          "english": "costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0025",
+          "french": "Le costume",
+          "english": "a suit",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0026",
+          "french": "Le costume (de fête / de carnaval)",
+          "english": "a costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0027",
+          "french": "Le déguisement",
+          "english": "a disguise",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0028",
+          "french": "Se déguiser",
+          "english": "to dress up",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0029",
+          "french": "Porter un déguisement",
+          "english": "to wear a costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0030",
+          "french": "Un costume de pirate",
+          "english": "a pirate costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0031",
+          "french": "Un costume de princesse",
+          "english": "a princess costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0032",
+          "french": "Un costume de super-héros",
+          "english": "a superhero costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0033",
+          "french": "Un costume de sorcière",
+          "english": "a witch costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0034",
+          "french": "Un costume de clown",
+          "english": "a clown costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0035",
+          "french": "Un costume d’animal",
+          "english": "an animal costume",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0036",
+          "french": "Le masque",
+          "english": "a mask",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0037",
+          "french": "Le maquillage",
+          "english": "makeup",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0038",
+          "french": "Se maquiller",
+          "english": "to put on makeup",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0039",
+          "french": "La perruque",
+          "english": "a wig",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0040",
+          "french": "Le chapeau",
+          "english": "a hat",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0041",
+          "french": "Les accessoires",
+          "english": "accessories",
+          "imageName": null
+        },
+        {
+          "id": "vetements_0042",
+          "french": "Une fête déguisée",
+          "english": "a costume party",
+          "imageName": null
+        }
+      ]
+    },
+    {
+      "id": "corps",
+      "nameFR": "Le Corps Humain",
+      "nameEN": "Human Body",
+      "icon": "figure.stand",
+      "items": [
+        {
+          "id": "corps_0001",
+          "french": "",
+          "english": "",
+          "imageName": "page_032.jpg"
+        },
+        {
+          "id": "corps_0002",
+          "french": "",
+          "english": "",
+          "imageName": "page_033.jpg"
+        },
+        {
+          "id": "corps_0003",
+          "french": "",
+          "english": "",
+          "imageName": "page_034.jpg"
+        },
+        {
+          "id": "corps_0004",
+          "french": "",
+          "english": "",
+          "imageName": "page_035.jpg"
+        },
+        {
+          "id": "corps_0005",
+          "french": "",
+          "english": "",
+          "imageName": "page_036.jpg"
+        },
+        {
+          "id": "corps_0006",
+          "french": "",
+          "english": "",
+          "imageName": "page_037.jpg"
+        }
+      ]
+    },
+    {
+      "id": "contraires",
+      "nameFR": "Les Contraires",
+      "nameEN": "Opposites",
+      "icon": "arrow.left.arrow.right",
+      "items": [
+        {
+          "id": "contraires_0001",
+          "french": "",
+          "english": "",
+          "imageName": "page_038.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nourriture",
+      "nameFR": "Nourriture & Cuisine",
+      "nameEN": "Food & Kitchen",
+      "icon": "fork.knife",
+      "items": [
+        {
+          "id": "nourriture_0001",
+          "french": "",
+          "english": "",
+          "imageName": "page_039.jpg"
+        },
+        {
+          "id": "nourriture_0002",
+          "french": "",
+          "english": "",
+          "imageName": "page_040.jpg"
+        },
+        {
+          "id": "nourriture_0003",
+          "french": "Gramme",
+          "english": "gram",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0004",
+          "french": "Litre",
+          "english": "liter",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0005",
+          "french": "Chaud",
+          "english": "hot",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0006",
+          "french": "Froid",
+          "english": "cold",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0007",
+          "french": "Remuer",
+          "english": "to mix",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0008",
+          "french": "Mixer",
+          "english": "to bled",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0009",
+          "french": "Se bruler",
+          "english": "to burn oneself",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0010",
+          "french": "Fondre",
+          "english": "to melt",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0011",
+          "french": "Malaxer",
+          "english": "mix by hand",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0012",
+          "french": "Chauffer",
+          "english": "to heat",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0013",
+          "french": "Couper",
+          "english": "to cut",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0014",
+          "french": "Éplucher",
+          "english": "to peel",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0015",
+          "french": "Casser",
+          "english": "to break",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0016",
+          "french": "Verser",
+          "english": "to pour",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0017",
+          "french": "Mettre",
+          "english": "to put",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0018",
+          "french": "Mélanger",
+          "english": "to mix",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0019",
+          "french": "Préparer",
+          "english": "to prepare",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0020",
+          "french": "Faire",
+          "english": "to do / to make",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0021",
+          "french": "Écraser",
+          "english": "to mash",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0022",
+          "french": "Cuire",
+          "english": "to cook",
+          "imageName": null
+        },
+        {
+          "id": "nourriture_0023",
+          "french": "",
+          "english": "",
+          "imageName": "page_041.jpg"
+        },
+        {
+          "id": "nourriture_0024",
+          "french": "",
+          "english": "",
+          "imageName": "page_042.jpg"
+        },
+        {
+          "id": "nourriture_0025",
+          "french": "",
+          "english": "",
+          "imageName": "page_043.jpg"
+        },
+        {
+          "id": "nourriture_0026",
+          "french": "",
+          "english": "",
+          "imageName": "page_044.jpg"
+        },
+        {
+          "id": "nourriture_0027",
+          "french": "",
+          "english": "",
+          "imageName": "page_045.jpg"
+        },
+        {
+          "id": "nourriture_0028",
+          "french": "",
+          "english": "",
+          "imageName": "page_046.jpg"
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "nameFR": "Actions Quotidiennes",
+      "nameEN": "Daily Actions",
+      "icon": "list.bullet",
+      "items": [
+        {
+          "id": "actions_0001",
+          "french": "",
+          "english": "",
+          "imageName": "page_047.jpg"
+        },
+        {
+          "id": "actions_0002",
+          "french": "Action de la journée",
+          "english": "Actions of the day",
+          "imageName": null
+        },
+        {
+          "id": "actions_0003",
+          "french": "",
+          "english": "",
+          "imageName": "page_048.jpg"
+        },
+        {
+          "id": "actions_0004",
+          "french": "",
+          "english": "",
+          "imageName": "page_049.jpg"
+        },
+        {
+          "id": "actions_0005",
+          "french": "",
+          "english": "",
+          "imageName": "page_050.jpg"
+        },
+        {
+          "id": "actions_0006",
+          "french": "",
+          "english": "",
+          "imageName": "page_051.jpg"
+        },
+        {
+          "id": "actions_0007",
+          "french": "",
+          "english": "",
+          "imageName": "page_052.jpg"
+        },
+        {
+          "id": "actions_0008",
+          "french": "",
+          "english": "",
+          "imageName": "page_053.jpg"
+        },
+        {
+          "id": "actions_0009",
+          "french": "",
+          "english": "",
+          "imageName": "page_054.jpg"
+        },
+        {
+          "id": "actions_0010",
+          "french": "Trier",
+          "english": "to sort",
+          "imageName": null
+        },
+        {
+          "id": "actions_0011",
+          "french": "Raconter",
+          "english": "to tell / to tell a story",
+          "imageName": null
+        },
+        {
+          "id": "actions_0012",
+          "french": "Travailler",
+          "english": "to work",
+          "imageName": null
+        },
+        {
+          "id": "actions_0013",
+          "french": "Parler",
+          "english": "to speak / to talk",
+          "imageName": null
+        },
+        {
+          "id": "actions_0014",
+          "french": "Repasser",
+          "english": "to iron",
+          "imageName": null
+        },
+        {
+          "id": "actions_0015",
+          "french": "Effacer",
+          "english": "to erase",
+          "imageName": null
+        },
+        {
+          "id": "actions_0016",
+          "french": "Bonjour",
+          "english": "hello",
+          "imageName": null
+        },
+        {
+          "id": "actions_0017",
+          "french": "Au revoir",
+          "english": "goodbye",
+          "imageName": null
+        },
+        {
+          "id": "actions_0018",
+          "french": "S’il te plaît",
+          "english": "please",
+          "imageName": null
+        },
+        {
+          "id": "actions_0019",
+          "french": "Merci",
+          "english": "thank you",
+          "imageName": null
+        },
+        {
+          "id": "actions_0020",
+          "french": "De rien",
+          "english": "you’re welcome",
+          "imageName": null
+        },
+        {
+          "id": "actions_0021",
+          "french": "Bon appétit",
+          "english": "enjoy your meal",
+          "imageName": null
+        },
+        {
+          "id": "actions_0022",
+          "french": "",
+          "english": "",
+          "imageName": "page_055.jpg"
+        },
+        {
+          "id": "actions_0023",
+          "french": "",
+          "english": "",
+          "imageName": "page_056.jpg"
+        },
+        {
+          "id": "actions_0024",
+          "french": "",
+          "english": "",
+          "imageName": "page_057.jpg"
+        },
+        {
+          "id": "actions_0025",
+          "french": "",
+          "english": "",
+          "imageName": "page_058.jpg"
+        },
+        {
+          "id": "actions_0026",
+          "french": "",
+          "english": "",
+          "imageName": "page_059.jpg"
+        },
+        {
+          "id": "actions_0027",
+          "french": "",
+          "english": "",
+          "imageName": "page_060.jpg"
+        },
+        {
+          "id": "actions_0028",
+          "french": "",
+          "english": "",
+          "imageName": "page_061.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "nameFR": "Le Sport",
+      "nameEN": "Sports",
+      "icon": "figure.run",
+      "items": [
+        {
+          "id": "sport_0001",
+          "french": "Le sport",
+          "english": "sport",
+          "imageName": null
+        },
+        {
+          "id": "sport_0002",
+          "french": "Faire du sport",
+          "english": "to play sports",
+          "imageName": null
+        },
+        {
+          "id": "sport_0003",
+          "french": "Le tennis",
+          "english": "tennis",
+          "imageName": null
+        },
+        {
+          "id": "sport_0004",
+          "french": "Le badminton",
+          "english": "badminton",
+          "imageName": null
+        },
+        {
+          "id": "sport_0005",
+          "french": "La natation",
+          "english": "swimming",
+          "imageName": null
+        },
+        {
+          "id": "sport_0006",
+          "french": "Nager",
+          "english": "to swim",
+          "imageName": null
+        },
+        {
+          "id": "sport_0007",
+          "french": "L’athlétisme",
+          "english": "athletics",
+          "imageName": null
+        },
+        {
+          "id": "sport_0008",
+          "french": "Le vélo",
+          "english": "cycling",
+          "imageName": null
+        },
+        {
+          "id": "sport_0009",
+          "french": "Le snowboard",
+          "english": "snowboarding",
+          "imageName": null
+        },
+        {
+          "id": "sport_0010",
+          "french": "Courir",
+          "english": "to run",
+          "imageName": null
+        },
+        {
+          "id": "sport_0011",
+          "french": "Sauter",
+          "english": "to jump",
+          "imageName": null
+        },
+        {
+          "id": "sport_0012",
+          "french": "Lancer",
+          "english": "to throw",
+          "imageName": null
+        },
+        {
+          "id": "sport_0013",
+          "french": "",
+          "english": "",
+          "imageName": "page_062.jpg"
+        }
+      ]
+    },
+    {
+      "id": "passetemps",
+      "nameFR": "Les Passe-temps",
+      "nameEN": "Hobbies",
+      "icon": "star",
+      "items": [
+        {
+          "id": "passetemps_0001",
+          "french": "",
+          "english": "",
+          "imageName": "page_063.jpg"
+        },
+        {
+          "id": "passetemps_0002",
+          "french": "",
+          "english": "",
+          "imageName": "page_064.jpg"
+        },
+        {
+          "id": "passetemps_0003",
+          "french": "",
+          "english": "",
+          "imageName": "page_065.jpg"
+        },
+        {
+          "id": "passetemps_0004",
+          "french": "",
+          "english": "",
+          "imageName": "page_066.jpg"
+        },
+        {
+          "id": "passetemps_0005",
+          "french": "",
+          "english": "",
+          "imageName": "page_067.jpg"
+        },
+        {
+          "id": "passetemps_0006",
+          "french": "",
+          "english": "",
+          "imageName": "page_068.jpg"
+        },
+        {
+          "id": "passetemps_0007",
+          "french": "",
+          "english": "",
+          "imageName": "page_069.jpg"
+        },
+        {
+          "id": "passetemps_0008",
+          "french": "",
+          "english": "",
+          "imageName": "page_070.jpg"
+        },
+        {
+          "id": "passetemps_0009",
+          "french": "",
+          "english": "",
+          "imageName": "page_071.jpg"
+        },
+        {
+          "id": "passetemps_0010",
+          "french": "",
+          "english": "",
+          "imageName": "page_072.jpg"
+        },
+        {
+          "id": "passetemps_0011",
+          "french": "",
+          "english": "",
+          "imageName": "page_073.jpg"
+        },
+        {
+          "id": "passetemps_0012",
+          "french": "",
+          "english": "",
+          "imageName": "page_074.jpg"
+        },
+        {
+          "id": "passetemps_0013",
+          "french": "",
+          "english": "",
+          "imageName": "page_075.jpg"
+        },
+        {
+          "id": "passetemps_0014",
+          "french": "",
+          "english": "",
+          "imageName": "page_076.jpg"
+        },
+        {
+          "id": "passetemps_0015",
+          "french": "",
+          "english": "",
+          "imageName": "page_077.jpg"
+        },
+        {
+          "id": "passetemps_0016",
+          "french": "",
+          "english": "",
+          "imageName": "page_078.jpg"
+        },
+        {
+          "id": "passetemps_0017",
+          "french": "",
+          "english": "",
+          "imageName": "page_079.jpg"
+        },
+        {
+          "id": "passetemps_0018",
+          "french": "",
+          "english": "",
+          "imageName": "page_080.jpg"
+        },
+        {
+          "id": "passetemps_0019",
+          "french": "",
+          "english": "",
+          "imageName": "page_081.jpg"
+        },
+        {
+          "id": "passetemps_0020",
+          "french": "",
+          "english": "",
+          "imageName": "page_082.jpg"
+        },
+        {
+          "id": "passetemps_0021",
+          "french": "",
+          "english": "",
+          "imageName": "page_083.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "nameFR": "Hygiène & Habillement",
+      "nameEN": "Hygiene & Dressing",
+      "icon": "shower",
+      "items": [
+        {
+          "id": "hygiene_0001",
+          "french": "Peigner",
+          "english": "To comb",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0002",
+          "french": "Coiffer",
+          "english": "To style hair",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0003",
+          "french": "Se laver",
+          "english": "To wash oneself",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0004",
+          "french": "Brosser",
+          "english": "To brush",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0005",
+          "french": "Court",
+          "english": "Short",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0006",
+          "french": "Attacher",
+          "english": "To tie / To fasten",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0007",
+          "french": "Long",
+          "english": "Long",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0008",
+          "french": "Lacer",
+          "english": "To lace",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0009",
+          "french": "Neuf",
+          "english": "New",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0010",
+          "french": "Enfiler",
+          "english": "To put on (clothes)",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0011",
+          "french": "Usé",
+          "english": "Worn",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0012",
+          "french": "Nouer",
+          "english": "To tie / To knot",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0013",
+          "french": "Grand",
+          "english": "Big / Tall",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0014",
+          "french": "Sécher",
+          "english": "To dry",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0015",
+          "french": "Petit",
+          "english": "Small",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0016",
+          "french": "Essuyer",
+          "english": "To wipe / To dry",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0017",
+          "french": "S’habiller",
+          "english": "To get dressed",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0018",
+          "french": "Frotter",
+          "english": "To rub",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0019",
+          "french": "Se déshabiller",
+          "english": "To get undressed",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0020",
+          "french": "Chaud",
+          "english": "Hot / Warm",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0021",
+          "french": "Fermer",
+          "english": "To close",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0022",
+          "french": "Froid",
+          "english": "Cold",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0023",
+          "french": "Ouvrir",
+          "english": "To open",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0024",
+          "french": "Boutonner",
+          "english": "To button",
+          "imageName": null
+        },
+        {
+          "id": "hygiene_0025",
+          "french": "Déboutonner",
+          "english": "To unbutton",
+          "imageName": null
+        }
+      ]
+    },
+    {
+      "id": "pays",
+      "nameFR": "Les Pays",
+      "nameEN": "Countries",
+      "icon": "globe",
+      "items": [
+        {
+          "id": "pays_0001",
+          "french": "Le Portugal",
+          "english": "Portugal",
+          "imageName": null
+        },
+        {
+          "id": "pays_0002",
+          "french": "Le Royaume-Uni",
+          "english": "the United Kingdom",
+          "imageName": null
+        },
+        {
+          "id": "pays_0003",
+          "french": "L’Irlande",
+          "english": "Ireland",
+          "imageName": null
+        },
+        {
+          "id": "pays_0004",
+          "french": "La Belgique",
+          "english": "Belgium",
+          "imageName": null
+        },
+        {
+          "id": "pays_0005",
+          "french": "La Suisse",
+          "english": "Switzerland",
+          "imageName": null
+        },
+        {
+          "id": "pays_0006",
+          "french": "Les Pays-Bas",
+          "english": "the Netherlands",
+          "imageName": null
+        },
+        {
+          "id": "pays_0007",
+          "french": "Le Canada",
+          "english": "Canada",
+          "imageName": null
+        },
+        {
+          "id": "pays_0008",
+          "french": "L’Argentine",
+          "english": "Argentina",
+          "imageName": null
+        },
+        {
+          "id": "pays_0009",
+          "french": "Le Japon",
+          "english": "Japan",
+          "imageName": null
+        },
+        {
+          "id": "pays_0010",
+          "french": "La Corée du Sud",
+          "english": "South Korea",
+          "imageName": null
+        },
+        {
+          "id": "pays_0011",
+          "french": "L’Inde",
+          "english": "India",
+          "imageName": null
+        },
+        {
+          "id": "pays_0012",
+          "french": "L’Australie",
+          "english": "Australia",
+          "imageName": null
+        },
+        {
+          "id": "pays_0013",
+          "french": "La Nouvelle-Zélande",
+          "english": "New Zealand",
+          "imageName": null
+        },
+        {
+          "id": "pays_0014",
+          "french": "Le Maroc",
+          "english": "Morocco",
+          "imageName": null
+        },
+        {
+          "id": "pays_0015",
+          "french": "La Tunisie",
+          "english": "Tunisia",
+          "imageName": null
+        },
+        {
+          "id": "pays_0016",
+          "french": "L’Égypte",
+          "english": "Egypt",
+          "imageName": null
+        },
+        {
+          "id": "pays_0017",
+          "french": "L’Afrique du Sud",
+          "english": "South Africa",
+          "imageName": null
+        },
+        {
+          "id": "pays_0018",
+          "french": "",
+          "english": "",
+          "imageName": "page_085.jpg"
+        },
+        {
+          "id": "pays_0019",
+          "french": "",
+          "english": "",
+          "imageName": "page_086.jpg"
+        },
+        {
+          "id": "pays_0020",
+          "french": "",
+          "english": "",
+          "imageName": "page_087.jpg"
+        },
+        {
+          "id": "pays_0021",
+          "french": "",
+          "english": "",
+          "imageName": "page_088.jpg"
+        },
+        {
+          "id": "pays_0022",
+          "french": "",
+          "english": "",
+          "imageName": "page_089.jpg"
+        },
+        {
+          "id": "pays_0023",
+          "french": "",
+          "english": "",
+          "imageName": "page_090.jpg"
+        },
+        {
+          "id": "pays_0024",
+          "french": "",
+          "english": "",
+          "imageName": "page_091.jpg"
+        },
+        {
+          "id": "pays_0025",
+          "french": "",
+          "english": "",
+          "imageName": "page_092.jpg"
+        }
+      ]
+    },
+    {
+      "id": "verbes",
+      "nameFR": "Verbes d'Actions",
+      "nameEN": "Action Verbs",
+      "icon": "bolt",
+      "items": [
+        {
+          "id": "verbes_0001",
+          "french": "",
+          "english": "",
+          "imageName": "page_093.jpg"
+        },
+        {
+          "id": "verbes_0002",
+          "french": "",
+          "english": "",
+          "imageName": "page_094.jpg"
+        }
+      ]
+    }
+  ]
+}

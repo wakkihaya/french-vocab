@@ -15,19 +15,31 @@ struct CategoryListView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                LazyVGrid(columns: columns, spacing: 16) {
-                    ForEach(dataService.categories) { category in
-                        Button {
-                            selectedCategory = category
-                        } label: {
-                            CategoryCardView(category: category)
-                        }
-                        .buttonStyle(.plain)
+                VStack(alignment: .leading, spacing: 0) {
+                    HStack {
+                        Text("Tap a category to start learning ✨")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                        Spacer()
                     }
+                    .padding(.horizontal, 20)
+                    .padding(.bottom, 12)
+
+                    LazyVGrid(columns: columns, spacing: 16) {
+                        ForEach(dataService.categories) { category in
+                            Button {
+                                selectedCategory = category
+                            } label: {
+                                CategoryCardView(category: category)
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                    .padding(.horizontal, 16)
                 }
-                .padding(16)
+                .padding(.top, 4)
             }
-            .navigationTitle("Vocabulaire")
+            .navigationTitle("🇫🇷 Vocabulaire")
             .background(Color(.systemGroupedBackground))
             .sheet(item: $selectedCategory) { category in
                 SessionSetupSheet(category: category)
@@ -43,31 +55,45 @@ struct CategoryCardView: View {
     let category: Category
 
     private var itemIds: [String] { category.items.map(\.id) }
-
-    private var learnedCount: Int {
-        PersistenceService.learnedCount(for: itemIds, in: context)
-    }
-
+    private var learnedCount: Int { PersistenceService.learnedCount(for: itemIds, in: context) }
     private var progress: Double {
         guard !itemIds.isEmpty else { return 0 }
         return Double(learnedCount) / Double(itemIds.count)
     }
 
+    private static let accentColors: [Color] = [
+        .pink, .teal, .orange, .blue, .purple, .red, .green, .indigo, .mint, .cyan
+    ]
+
+    private var accent: Color {
+        let idx = abs(category.id.hashValue) % Self.accentColors.count
+        return Self.accentColors[idx]
+    }
+
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack {
-                Image(systemName: category.icon)
-                    .font(.title2)
-                    .foregroundStyle(.indigo)
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .top) {
+                ZStack {
+                    Circle()
+                        .fill(accent.opacity(0.15))
+                        .frame(width: 46, height: 46)
+                    Image(systemName: category.icon)
+                        .font(.title3)
+                        .foregroundStyle(accent)
+                }
                 Spacer()
                 Text("\(learnedCount)/\(itemIds.count)")
-                    .font(.caption2)
-                    .foregroundStyle(.secondary)
+                    .font(.caption2.weight(.semibold))
+                    .foregroundStyle(accent)
+                    .padding(.horizontal, 8)
+                    .padding(.vertical, 4)
+                    .background(accent.opacity(0.1))
+                    .clipShape(Capsule())
             }
 
-            VStack(alignment: .leading, spacing: 2) {
+            VStack(alignment: .leading, spacing: 3) {
                 Text(category.nameFR)
-                    .font(.headline)
+                    .font(.subheadline.weight(.bold))
                     .foregroundStyle(.primary)
                     .lineLimit(2)
                 Text(category.nameEN)
@@ -76,16 +102,12 @@ struct CategoryCardView: View {
             }
 
             ProgressView(value: progress)
-                .tint(progressColor(progress))
-                .scaleEffect(x: 1, y: 1.5, anchor: .center)
+                .tint(progress >= 1.0 ? .green : accent)
+                .scaleEffect(x: 1, y: 1.8, anchor: .center)
         }
-        .padding(14)
+        .padding(16)
         .background(.background)
-        .clipShape(RoundedRectangle(cornerRadius: 16))
-        .shadow(color: .black.opacity(0.07), radius: 6, x: 0, y: 2)
-    }
-
-    private func progressColor(_ p: Double) -> Color {
-        p >= 1.0 ? .green : p > 0 ? .indigo : .gray.opacity(0.4)
+        .clipShape(RoundedRectangle(cornerRadius: 22))
+        .shadow(color: accent.opacity(0.22), radius: 10, x: 0, y: 5)
     }
 }

@@ -21,11 +21,13 @@ struct SessionSummaryView: View {
             // Trophy / icon
             ZStack {
                 Circle()
-                    .fill(trophyColor.opacity(0.15))
-                    .frame(width: 100, height: 100)
-                Image(systemName: trophyIcon)
-                    .font(.system(size: 44))
-                    .foregroundStyle(trophyColor)
+                    .fill(trophyColor.opacity(0.12))
+                    .frame(width: 120, height: 120)
+                Circle()
+                    .fill(trophyColor.opacity(0.08))
+                    .frame(width: 90, height: 90)
+                Text(trophyEmoji)
+                    .font(.system(size: 52))
             }
             .padding(.bottom, 16)
 
@@ -39,11 +41,11 @@ struct SessionSummaryView: View {
                 .padding(.bottom, 32)
 
             // Stats grid
-            HStack(spacing: 16) {
-                StatCard(count: learnedCount, label: "Learned", color: .green, icon: "checkmark.circle.fill")
-                StatCard(count: notLearnedCount, label: "Not Learned", color: .red, icon: "xmark.circle.fill")
+            HStack(spacing: 12) {
+                StatCard(count: learnedCount, label: "Learned", color: .green, emoji: "✅")
+                StatCard(count: notLearnedCount, label: "Not yet", color: .red, emoji: "❌")
                 if skippedCount > 0 {
-                    StatCard(count: skippedCount, label: "Skipped", color: .orange, icon: "minus.circle.fill")
+                    StatCard(count: skippedCount, label: "Skipped", color: .orange, emoji: "⏭️")
                 }
             }
             .padding(.horizontal)
@@ -73,15 +75,20 @@ struct SessionSummaryView: View {
 
             // Done button
             Button(action: onDone) {
-                Text("Done")
-                    .font(.headline)
-                    .frame(maxWidth: .infinity)
-                    .padding()
-                    .background(Color.indigo)
-                    .foregroundStyle(.white)
-                    .clipShape(RoundedRectangle(cornerRadius: 14))
-                    .padding(.horizontal)
-                    .padding(.bottom, 8)
+                HStack(spacing: 8) {
+                    Text("🎉")
+                    Text("Done")
+                        .font(.headline)
+                }
+                .frame(maxWidth: .infinity)
+                .padding()
+                .background(
+                    LinearGradient(colors: [.purple, .indigo], startPoint: .leading, endPoint: .trailing)
+                )
+                .foregroundStyle(.white)
+                .clipShape(RoundedRectangle(cornerRadius: 18))
+                .padding(.horizontal)
+                .padding(.bottom, 8)
             }
         }
         .background(Color(.systemGroupedBackground).ignoresSafeArea())
@@ -91,12 +98,12 @@ struct SessionSummaryView: View {
         learnedRatio >= 0.8 ? .green : learnedRatio >= 0.5 ? .indigo : .orange
     }
 
-    private var trophyIcon: String {
-        learnedRatio >= 0.8 ? "trophy.fill" : learnedRatio >= 0.5 ? "star.fill" : "flame.fill"
+    private var trophyEmoji: String {
+        learnedRatio >= 0.8 ? "🏆" : learnedRatio >= 0.5 ? "⭐️" : "🔥"
     }
 
     private var trophyTitle: String {
-        learnedRatio >= 0.8 ? "Excellent!" : learnedRatio >= 0.5 ? "Good job!" : "Keep going!"
+        learnedRatio >= 0.8 ? "Excellent! 🎉" : learnedRatio >= 0.5 ? "Good job! 💪" : "Keep going! 🚀"
     }
 }
 
@@ -106,22 +113,22 @@ private struct StatCard: View {
     let count: Int
     let label: String
     let color: Color
-    let icon: String
+    let emoji: String
 
     var body: some View {
         VStack(spacing: 6) {
-            Image(systemName: icon)
+            Text(emoji)
                 .font(.title2)
-                .foregroundStyle(color)
             Text("\(count)")
-                .font(.title3.bold())
+                .font(.title2.bold())
+                .foregroundStyle(color)
             Text(label)
-                .font(.caption)
+                .font(.caption.weight(.medium))
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity)
-        .padding(.vertical, 14)
-        .background(color.opacity(0.08))
-        .clipShape(RoundedRectangle(cornerRadius: 14))
+        .padding(.vertical, 16)
+        .background(color.opacity(0.1))
+        .clipShape(RoundedRectangle(cornerRadius: 18))
     }
 }

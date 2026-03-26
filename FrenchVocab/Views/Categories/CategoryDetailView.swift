@@ -38,7 +38,7 @@ struct CategoryDetailView: View {
             Divider()
 
             // Vocab list
-            List(category.items) { item in
+            List(category.items.filter { !$0.isImageOnly }) { item in
                 VocabItemRow(item: item)
                     .listRowSeparator(.hidden)
                     .listRowInsets(EdgeInsets(top: 4, leading: 16, bottom: 4, trailing: 16))

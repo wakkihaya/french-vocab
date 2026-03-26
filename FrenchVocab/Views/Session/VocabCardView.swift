@@ -8,9 +8,10 @@ struct VocabCardView: View {
 
     var body: some View {
         ZStack {
-            RoundedRectangle(cornerRadius: 20)
+            RoundedRectangle(cornerRadius: 26)
                 .fill(.background)
-                .shadow(color: .black.opacity(0.12), radius: 12, x: 0, y: 4)
+                .shadow(color: Color.purple.opacity(0.12), radius: 20, x: 0, y: 8)
+                .shadow(color: .black.opacity(0.06), radius: 4, x: 0, y: 2)
 
             VStack(spacing: 16) {
                 if item.isImageOnly {
@@ -25,7 +26,7 @@ struct VocabCardView: View {
                         imageView(name: imgName)
                             .scaledToFill()
                             .frame(height: 180)
-                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                            .clipShape(RoundedRectangle(cornerRadius: 18))
                             .padding(.horizontal, 16)
                             .padding(.top, 16)
                     } else {
@@ -52,13 +53,16 @@ struct VocabCardView: View {
                                     isRevealed = true
                                 }
                             } label: {
-                                Text("Tap to reveal")
-                                    .font(.subheadline)
-                                    .foregroundStyle(.indigo)
-                                    .padding(.horizontal, 16)
-                                    .padding(.vertical, 6)
-                                    .background(Color.indigo.opacity(0.1))
-                                    .clipShape(Capsule())
+                                HStack(spacing: 6) {
+                                    Text("👀")
+                                    Text("Reveal translation")
+                                        .font(.subheadline.weight(.medium))
+                                }
+                                .foregroundStyle(.purple)
+                                .padding(.horizontal, 20)
+                                .padding(.vertical, 10)
+                                .background(Color.purple.opacity(0.1))
+                                .clipShape(Capsule())
                             }
                         }
                     }

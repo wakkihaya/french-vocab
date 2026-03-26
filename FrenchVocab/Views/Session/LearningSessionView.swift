@@ -40,18 +40,22 @@ struct LearningSessionView: View {
                             .foregroundStyle(.secondary)
                     }
                     Spacer()
-                    Text("\(currentIndex)/\(items.count)")
-                        .font(.subheadline.weight(.semibold))
+                    Text("Card \(currentIndex + 1) of \(items.count)")
+                        .font(.caption.weight(.semibold))
                         .foregroundStyle(.secondary)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 6)
+                        .background(Color(.secondarySystemGroupedBackground))
+                        .clipShape(Capsule())
                 }
                 .padding(.horizontal)
                 .padding(.top, 16)
 
                 // Progress bar
                 ProgressView(value: progress)
-                    .tint(.indigo)
+                    .tint(.purple)
                     .padding(.horizontal)
-                    .padding(.top, 8)
+                    .padding(.top, 10)
 
                 Spacer()
 
@@ -95,15 +99,23 @@ struct LearningSessionView: View {
 
                 // Action hints
                 HStack {
-                    Label("Not learned", systemImage: "xmark")
-                        .font(.subheadline)
-                        .foregroundStyle(.red.opacity(0.8))
+                    VStack(spacing: 4) {
+                        Text("👈")
+                            .font(.title3)
+                        Text("Not yet")
+                            .font(.caption.weight(.medium))
+                            .foregroundStyle(.red.opacity(0.8))
+                    }
                     Spacer()
-                    Label("Learned", systemImage: "checkmark")
-                        .font(.subheadline)
-                        .foregroundStyle(.green.opacity(0.8))
+                    VStack(spacing: 4) {
+                        Text("👉")
+                            .font(.title3)
+                        Text("Got it!")
+                            .font(.caption.weight(.medium))
+                            .foregroundStyle(.green.opacity(0.8))
+                    }
                 }
-                .padding(.horizontal, 32)
+                .padding(.horizontal, 40)
                 .padding(.bottom, 32)
             }
         }
@@ -131,23 +143,17 @@ struct LearningSessionView: View {
         let swipeLeft = dragOffset.width < -40
         ZStack {
             if swipeRight {
-                RoundedRectangle(cornerRadius: 20)
-                    .fill(Color.green.opacity(min(0.4, Double((dragOffset.width - 40) / 150))))
-                VStack {
-                    Image(systemName: "checkmark.circle.fill")
-                        .font(.system(size: 60))
-                        .foregroundStyle(.green)
-                        .opacity(min(1, Double((dragOffset.width - 40) / 100)))
-                }
+                RoundedRectangle(cornerRadius: 26)
+                    .fill(Color.green.opacity(min(0.35, Double((dragOffset.width - 40) / 150))))
+                Text("👍")
+                    .font(.system(size: 64))
+                    .opacity(min(1, Double((dragOffset.width - 40) / 100)))
             } else if swipeLeft {
-                RoundedRectangle(cornerRadius: 20)
-                    .fill(Color.red.opacity(min(0.4, Double((-dragOffset.width - 40) / 150))))
-                VStack {
-                    Image(systemName: "xmark.circle.fill")
-                        .font(.system(size: 60))
-                        .foregroundStyle(.red)
-                        .opacity(min(1, Double((-dragOffset.width - 40) / 100)))
-                }
+                RoundedRectangle(cornerRadius: 26)
+                    .fill(Color.red.opacity(min(0.35, Double((-dragOffset.width - 40) / 150))))
+                Text("👎")
+                    .font(.system(size: 64))
+                    .opacity(min(1, Double((-dragOffset.width - 40) / 100)))
             }
         }
     }

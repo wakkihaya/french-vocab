@@ -12,11 +12,12 @@ struct SessionSetupSheet: View {
     @State private var showSession = false
 
     private var availableItems: [VocabItem] {
+        let textItems = category.items.filter { !$0.isImageOnly }
         if onlyNotLearned {
-            let notLearnedIds = PersistenceService.notLearnedIds(from: category.items.map(\.id), in: context)
-            return category.items.filter { notLearnedIds.contains($0.id) }
+            let notLearnedIds = PersistenceService.notLearnedIds(from: textItems.map(\.id), in: context)
+            return textItems.filter { notLearnedIds.contains($0.id) }
         }
-        return category.items
+        return textItems
     }
 
     private var maxCards: Int { max(1, availableItems.count) }

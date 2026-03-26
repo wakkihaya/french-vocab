@@ -10,7 +10,7 @@ struct NotLearnedListView: View {
     private var notLearnedByCategory: [(Category, [VocabItem])] {
         let learnedIds = Set(learnedRecords.filter(\.isLearned).map(\.itemId))
         return dataService.categories.compactMap { cat in
-            let items = cat.items.filter { !learnedIds.contains($0.id) }
+            let items = cat.items.filter { !$0.isImageOnly && !learnedIds.contains($0.id) }
             return items.isEmpty ? nil : (cat, items)
         }
     }
