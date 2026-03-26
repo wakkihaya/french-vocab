@@ -74,6 +74,9 @@ struct VocabCardView: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .onAppear { isRevealed = false }
+        .onChange(of: item.id) { _, _ in
+            isRevealed = false
+        }
     }
 
     @ViewBuilder
