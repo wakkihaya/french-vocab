@@ -1,0 +1,103 @@
+import SwiftUI
+
+struct VocabCardView: View {
+    let item: VocabItem
+    let isFlipped: Bool
+
+    @State private var isRevealed = false
+
+    var body: some View {
+        ZStack {
+            RoundedRectangle(cornerRadius: 20)
+                .fill(.background)
+                .shadow(color: .black.opacity(0.12), radius: 12, x: 0, y: 4)
+
+            VStack(spacing: 16) {
+                if item.isImageOnly {
+                    // Full-page image card
+                    imageView(name: item.imageName!)
+                        .scaledToFit()
+                        .clipShape(RoundedRectangle(cornerRadius: 12))
+                        .padding(12)
+                } else {
+                    // Text card (optionally with image)
+                    if let imgName = item.imageName {
+                        imageView(name: imgName)
+                            .scaledToFill()
+                            .frame(height: 180)
+                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                            .padding(.horizontal, 16)
+                            .padding(.top, 16)
+                    } else {
+                        Spacer()
+                    }
+
+                    VStack(spacing: 8) {
+                        Text(item.french)
+                            .font(.title2.weight(.bold))
+                            .multilineTextAlignment(.center)
+                            .foregroundStyle(.primary)
+                            .padding(.horizontal, 16)
+
+                        if isRevealed {
+                            Text(item.english)
+                                .font(.title3)
+                                .multilineTextAlignment(.center)
+                                .foregroundStyle(.secondary)
+                                .padding(.horizontal, 16)
+                                .transition(.opacity.combined(with: .move(edge: .bottom)))
+                        } else {
+                            Button {
+                                withAnimation(.easeInOut(duration: 0.2)) {
+                                    isRevealed = true
+                                }
+                            } label: {
+                                Text("Tap to reveal")
+                                    .font(.subheadline)
+                                    .foregroundStyle(.indigo)
+                                    .padding(.horizontal, 16)
+                                    .padding(.vertical, 6)
+                                    .background(Color.indigo.opacity(0.1))
+                                    .clipShape(Capsule())
+                            }
+                        }
+                    }
+                    .padding(.bottom, 20)
+
+                    Spacer()
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .onAppear { isRevealed = false }
+    }
+
+    @ViewBuilder
+    private func imageView(name: String) -> some View {
+        if let uiImage = loadImage(named: name) {
+            Image(uiImage: uiImage)
+                .resizable()
+        } else {
+            ZStack {
+                RoundedRectangle(cornerRadius: 12)
+                    .fill(Color.secondary.opacity(0.1))
+                Image(systemName: "photo")
+                    .font(.largeTitle)
+                    .foregroundStyle(.secondary)
+            }
+        }
+    }
+
+    private func loadImage(named name: String) -> UIImage? {
+        // Images are in the PageImages folder in the bundle
+        if let url = Bundle.main.url(forResource: name, withExtension: nil, subdirectory: "PageImages") {
+            return UIImage(contentsOfFile: url.path)
+        }
+        // Fallback: strip extension and try
+        let base = (name as NSString).deletingPathExtension
+        if let url = Bundle.main.url(forResource: base, withExtension: "jpg", subdirectory: "PageImages") {
+            return UIImage(contentsOfFile: url.path)
+        }
+        return nil
+    }
+}

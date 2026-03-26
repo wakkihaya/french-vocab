@@ -1,0 +1,383 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09A47EC36246A38ADF875C03 /* SessionSetupSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9829DB2AD332438C9244B90C /* SessionSetupSheet.swift */; };
+		1AEC95AFC268A80ED2C7E617 /* SessionSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 315A06BB84EEB5CDC6A4F554 /* SessionSummaryView.swift */; };
+		56C155CA29DB49B428B2B520 /* FrenchVocabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9053CEE83BF042095917E9B0 /* FrenchVocabApp.swift */; };
+		5B8BE7A1418E327DAFD60DCC /* CategoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 147155C31F057E34C40205AB /* CategoryListView.swift */; };
+		62B536BD4292D7C8A8EDE1DD /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EE7943A9A2AD3801E18686B /* PersistenceService.swift */; };
+		6980D2ACDC2E3E2776D5FFBD /* VocabModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E725DB5E792630623A07710 /* VocabModels.swift */; };
+		90647AAE4E71108853D79DA2 /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E803F7AA9C9952E2C26298E0 /* DataService.swift */; };
+		9B89AC0838197827DD0639E0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A7912EDB3D78B9E2567DBB /* ContentView.swift */; };
+		9D828D314048689B5A42F0DB /* VocabCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A084AAB1356B9329DCA525B /* VocabCardView.swift */; };
+		BFC2E50B2BBC76F354583CFF /* LearningSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64BA61EA47843913AFEC80CF /* LearningSessionView.swift */; };
+		C1DB3CEB3A843220879FCE74 /* NotLearnedListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2BE4DB3D778CBA270326DF7 /* NotLearnedListView.swift */; };
+		D92E6535325C4AB8D9E30767 /* CategoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C623A653B19DD888588DA9E /* CategoryDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		147155C31F057E34C40205AB /* CategoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryListView.swift; sourceTree = "<group>"; };
+		19F3DD22C8959623D3DD048D /* FrenchVocab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FrenchVocab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C623A653B19DD888588DA9E /* CategoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryDetailView.swift; sourceTree = "<group>"; };
+		269F4C3B74FAE8D092CD44A4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		315A06BB84EEB5CDC6A4F554 /* SessionSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSummaryView.swift; sourceTree = "<group>"; };
+		37A7912EDB3D78B9E2567DBB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4EE7943A9A2AD3801E18686B /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		64BA61EA47843913AFEC80CF /* LearningSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningSessionView.swift; sourceTree = "<group>"; };
+		6E725DB5E792630623A07710 /* VocabModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabModels.swift; sourceTree = "<group>"; };
+		8A084AAB1356B9329DCA525B /* VocabCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabCardView.swift; sourceTree = "<group>"; };
+		9053CEE83BF042095917E9B0 /* FrenchVocabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrenchVocabApp.swift; sourceTree = "<group>"; };
+		9829DB2AD332438C9244B90C /* SessionSetupSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSetupSheet.swift; sourceTree = "<group>"; };
+		D2BE4DB3D778CBA270326DF7 /* NotLearnedListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotLearnedListView.swift; sourceTree = "<group>"; };
+		E803F7AA9C9952E2C26298E0 /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0610529B51E356022FFFEA65 /* FrenchVocab */ = {
+			isa = PBXGroup;
+			children = (
+				37A7912EDB3D78B9E2567DBB /* ContentView.swift */,
+				9053CEE83BF042095917E9B0 /* FrenchVocabApp.swift */,
+				269F4C3B74FAE8D092CD44A4 /* Info.plist */,
+				9DDE84521C958AC6B2FE8C62 /* Models */,
+				FB21DC7210A2C032C2ED67B2 /* Services */,
+				A08DA2A4BE832ED27893760D /* Views */,
+			);
+			path = FrenchVocab;
+			sourceTree = "<group>";
+		};
+		11CBA48CB5100B98929AE869 /* Categories */ = {
+			isa = PBXGroup;
+			children = (
+				1C623A653B19DD888588DA9E /* CategoryDetailView.swift */,
+				147155C31F057E34C40205AB /* CategoryListView.swift */,
+			);
+			path = Categories;
+			sourceTree = "<group>";
+		};
+		8111006F3D57C3BDAC696661 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				19F3DD22C8959623D3DD048D /* FrenchVocab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		84E860606CC42448C2DA7AD3 = {
+			isa = PBXGroup;
+			children = (
+				0610529B51E356022FFFEA65 /* FrenchVocab */,
+				8111006F3D57C3BDAC696661 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9DDE84521C958AC6B2FE8C62 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6E725DB5E792630623A07710 /* VocabModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A08DA2A4BE832ED27893760D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				11CBA48CB5100B98929AE869 /* Categories */,
+				ACF8CC31C0A5AB78552CBC94 /* NotLearned */,
+				C6CA0F45AFAF59E3663FF3D2 /* Session */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		ACF8CC31C0A5AB78552CBC94 /* NotLearned */ = {
+			isa = PBXGroup;
+			children = (
+				D2BE4DB3D778CBA270326DF7 /* NotLearnedListView.swift */,
+			);
+			path = NotLearned;
+			sourceTree = "<group>";
+		};
+		C6CA0F45AFAF59E3663FF3D2 /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				64BA61EA47843913AFEC80CF /* LearningSessionView.swift */,
+				9829DB2AD332438C9244B90C /* SessionSetupSheet.swift */,
+				315A06BB84EEB5CDC6A4F554 /* SessionSummaryView.swift */,
+				8A084AAB1356B9329DCA525B /* VocabCardView.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		FB21DC7210A2C032C2ED67B2 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E803F7AA9C9952E2C26298E0 /* DataService.swift */,
+				4EE7943A9A2AD3801E18686B /* PersistenceService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7AF168C98E822005FD30346F /* FrenchVocab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 707ACD6BE7A3E6FE0F71D197 /* Build configuration list for PBXNativeTarget "FrenchVocab" */;
+			buildPhases = (
+				0DC5DD8C3CC0D92B110FAD07 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FrenchVocab;
+			packageProductDependencies = (
+			);
+			productName = FrenchVocab;
+			productReference = 19F3DD22C8959623D3DD048D /* FrenchVocab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1BEAC4F46AA4591D267D125A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					7AF168C98E822005FD30346F = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 23A5FC6176811834B5DD9C2C /* Build configuration list for PBXProject "FrenchVocab" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 84E860606CC42448C2DA7AD3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7AF168C98E822005FD30346F /* FrenchVocab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0DC5DD8C3CC0D92B110FAD07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D92E6535325C4AB8D9E30767 /* CategoryDetailView.swift in Sources */,
+				5B8BE7A1418E327DAFD60DCC /* CategoryListView.swift in Sources */,
+				9B89AC0838197827DD0639E0 /* ContentView.swift in Sources */,
+				90647AAE4E71108853D79DA2 /* DataService.swift in Sources */,
+				56C155CA29DB49B428B2B520 /* FrenchVocabApp.swift in Sources */,
+				BFC2E50B2BBC76F354583CFF /* LearningSessionView.swift in Sources */,
+				C1DB3CEB3A843220879FCE74 /* NotLearnedListView.swift in Sources */,
+				62B536BD4292D7C8A8EDE1DD /* PersistenceService.swift in Sources */,
+				09A47EC36246A38ADF875C03 /* SessionSetupSheet.swift in Sources */,
+				1AEC95AFC268A80ED2C7E617 /* SessionSummaryView.swift in Sources */,
+				9D828D314048689B5A42F0DB /* VocabCardView.swift in Sources */,
+				6980D2ACDC2E3E2776D5FFBD /* VocabModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		18EFE7C058B652688B7E2DE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		4E4935B06B471C5E70FD68F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = FrenchVocab/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wakkihaya.FrenchVocab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8E855DD566245B3E53F845AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = FrenchVocab/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wakkihaya.FrenchVocab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A08AD441765FF5FB4925AEBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		23A5FC6176811834B5DD9C2C /* Build configuration list for PBXProject "FrenchVocab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A08AD441765FF5FB4925AEBB /* Debug */,
+				18EFE7C058B652688B7E2DE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		707ACD6BE7A3E6FE0F71D197 /* Build configuration list for PBXNativeTarget "FrenchVocab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E4935B06B471C5E70FD68F7 /* Debug */,
+				8E855DD566245B3E53F845AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1BEAC4F46AA4591D267D125A /* Project object */;
+}
