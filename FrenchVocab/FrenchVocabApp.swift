@@ -7,6 +7,7 @@ struct FrenchVocabApp: App {
         WindowGroup {
             ContentView()
                 .modelContainer(for: LearnedRecord.self)
+                .environment(DataService.shared)
         }
     }
 }

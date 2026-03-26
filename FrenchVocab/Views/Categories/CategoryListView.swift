@@ -3,19 +3,23 @@ import SwiftData
 
 struct CategoryListView: View {
     @Environment(\.modelContext) private var context
-    private let categories = DataService.shared.categories
+    @Environment(DataService.self) private var dataService
 
     private let columns = [
         GridItem(.flexible(), spacing: 16),
         GridItem(.flexible(), spacing: 16)
     ]
 
+    @State private var selectedCategory: Category?
+
     var body: some View {
         NavigationStack {
             ScrollView {
                 LazyVGrid(columns: columns, spacing: 16) {
-                    ForEach(categories) { category in
-                        NavigationLink(destination: CategoryDetailView(category: category)) {
+                    ForEach(dataService.categories) { category in
+                        Button {
+                            selectedCategory = category
+                        } label: {
                             CategoryCardView(category: category)
                         }
                         .buttonStyle(.plain)
@@ -25,6 +29,9 @@ struct CategoryListView: View {
             }
             .navigationTitle("Vocabulaire")
             .background(Color(.systemGroupedBackground))
+            .sheet(item: $selectedCategory) { category in
+                SessionSetupSheet(category: category)
+            }
         }
     }
 }

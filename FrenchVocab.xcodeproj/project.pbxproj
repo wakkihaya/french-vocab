@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AA000001000000000000AA01 /* vocabulary.json in Resources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000BB01 /* vocabulary.json */; };
+		AA000001000000000000AA02 /* PageImages in Resources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000BB02 /* PageImages */; };
 		09A47EC36246A38ADF875C03 /* SessionSetupSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9829DB2AD332438C9244B90C /* SessionSetupSheet.swift */; };
 		1AEC95AFC268A80ED2C7E617 /* SessionSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 315A06BB84EEB5CDC6A4F554 /* SessionSummaryView.swift */; };
 		56C155CA29DB49B428B2B520 /* FrenchVocabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9053CEE83BF042095917E9B0 /* FrenchVocabApp.swift */; };
@@ -36,6 +38,8 @@
 		9829DB2AD332438C9244B90C /* SessionSetupSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSetupSheet.swift; sourceTree = "<group>"; };
 		D2BE4DB3D778CBA270326DF7 /* NotLearnedListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotLearnedListView.swift; sourceTree = "<group>"; };
 		E803F7AA9C9952E2C26298E0 /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+		AA000001000000000000BB01 /* vocabulary.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = vocabulary.json; path = Resources/vocabulary.json; sourceTree = "<group>"; };
+		AA000001000000000000BB02 /* PageImages */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PageImages; path = Resources/PageImages; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -73,6 +77,8 @@
 			isa = PBXGroup;
 			children = (
 				0610529B51E356022FFFEA65 /* FrenchVocab */,
+				AA000001000000000000BB01 /* vocabulary.json */,
+				AA000001000000000000BB02 /* PageImages */,
 				8111006F3D57C3BDAC696661 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,6 +136,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 707ACD6BE7A3E6FE0F71D197 /* Build configuration list for PBXNativeTarget "FrenchVocab" */;
 			buildPhases = (
+				AA000001000000000000CC01 /* Resources */,
 				0DC5DD8C3CC0D92B110FAD07 /* Sources */,
 			);
 			buildRules = (
@@ -197,6 +204,18 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000001000000000000CC01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001000000000000AA01 /* vocabulary.json in Resources */,
+				AA000001000000000000AA02 /* PageImages in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
 		18EFE7C058B652688B7E2DE9 /* Release */ = {

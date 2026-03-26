@@ -5,7 +5,7 @@ struct NotLearnedListView: View {
     @Environment(\.modelContext) private var context
     @Query private var learnedRecords: [LearnedRecord]
 
-    private let dataService = DataService.shared
+    @Environment(DataService.self) private var dataService
 
     private var notLearnedByCategory: [(Category, [VocabItem])] {
         let learnedIds = Set(learnedRecords.filter(\.isLearned).map(\.itemId))

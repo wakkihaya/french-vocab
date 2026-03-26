@@ -1,5 +1,6 @@
 import Foundation
 
+@Observable
 final class DataService {
     static let shared = DataService()
 

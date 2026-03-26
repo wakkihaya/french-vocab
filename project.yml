@@ -21,7 +21,8 @@ targets:
         excludes:
           - "**/.DS_Store"
     resources:
-      - path: Resources
+      - path: Resources/vocabulary.json
+      - path: Resources/PageImages
         type: folder
     info:
       path: FrenchVocab/Info.plist
